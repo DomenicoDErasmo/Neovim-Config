@@ -91,3 +91,8 @@ vim.diagnostic.config({
   update_in_insert = false,
   severity_sort = true,
 })
+
+-- Overwrite files in place on save instead of rename-and-rewrite, so the file
+-- never briefly disappears (obsidian.nvim's rg backlink search raced with it
+-- on the NFS-mounted vault and failed with exit code 2)
+vim.o.backupcopy = "yes"
