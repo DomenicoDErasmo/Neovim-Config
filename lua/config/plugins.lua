@@ -235,6 +235,11 @@ return {
   {
     "obsidian-nvim/obsidian.nvim",
     ft = "markdown",
+    keys = {
+      { "<leader>ot", "<cmd>Obsidian tags<cr>", desc = "Obsidian tags" },
+      { "<leader>os", "<cmd>Obsidian search<cr>", desc = "Obsidian search" },
+      { "<leader>oo", "<cmd>Obsidian quick_switch<cr>", desc = "Obsidian notes" },
+    },
     config = cfg("obsidian"),
   },
 
