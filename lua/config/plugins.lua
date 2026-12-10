@@ -235,6 +235,9 @@ return {
   {
     "obsidian-nvim/obsidian.nvim",
     ft = "markdown",
+    -- obsidian.nvim detects pickers by scanning the runtimepath, so a
+    -- not-yet-loaded telescope makes it fall back to the native vim.ui.select.
+    dependencies = { "nvim-telescope/telescope.nvim" },
     keys = {
       { "<leader>nt", "<cmd>Obsidian tags<cr>", desc = "Obsidian tags" },
       { "<leader>ns", "<cmd>Obsidian search<cr>", desc = "Obsidian search" },
