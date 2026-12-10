@@ -12,4 +12,5 @@ require("which-key").add({
   { "<leader>u", group = "ui/toggle" },
   { "<leader>p", group = "python" },
   { "<leader>l", group = "leetcode" },
+  { "<leader>n", group = "obsidian" },
 })
